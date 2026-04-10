@@ -1,0 +1,14 @@
+# Build Artifacts
+server.exe
+*.exe
+*.o
+*.obj
+
+# Local Data Logs
+players_data.txt
+
+# Editor / System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

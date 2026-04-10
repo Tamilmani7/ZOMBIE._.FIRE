@@ -1,0 +1,12 @@
+{
+  "name": "zombie-fire-cpp",
+  "version": "1.0.0",
+  "description": "ZOMBIE FIRE: A high-performance survivor game with a native C++ backend.",
+  "scripts": {
+    "build": "build.bat",
+    "start": "echo 'Please run server.exe to start the C++ backend.' && exit 1",
+    "dev": "build.bat && server.exe"
+  },
+  "author": "Antigravity",
+  "license": "ISC"
+}
